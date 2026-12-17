@@ -1,7 +1,7 @@
-# Hoodium Mainchain EVM RPC Setup
-sudo bash evm-rpc-setup.sh
+# Hoodium Mainchain EVM RPC NGINX Setup
+sudo bash rpc-setup.sh
 
-git clone https://github.com/hoodium-io/evm-rpc-script
+git clone https://github.com/hoodium-io/evm-rpc-nginx
 
 However, for a production server I'd recommend creating a dedicated folder:
 
